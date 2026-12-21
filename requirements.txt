@@ -1,0 +1,12 @@
+numpy
+pandas
+torch>=2.0
+scikit-learn
+h5py
+scipy
+statsmodels
+matplotlib
+lifelines
+pyarrow
+huggingface_hub
+# ECG-FM model code: pip install git+https://github.com/Jwoo5/fairseq-signals

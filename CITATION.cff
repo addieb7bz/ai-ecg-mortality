@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these weights, please cite this work, CODE-15% and ECG-FM."
+title: "AI-ECG mortality score from a single 12-lead ECG (student + combined)"
+authors:
+  - name: "The authors (to be completed on publication)"
+version: "1.0"
+date-released: "2026-11-30"
+license: CC-BY-NC-4.0
+references:
+  - type: dataset
+    title: "CODE-15%: a large scale annotated dataset of 12-lead ECGs"
+    authors:
+      - family-names: Ribeiro
+        given-names: Antônio H.
+    doi: 10.5281/zenodo.4916206
+    year: 2021
+  - type: article
+    title: "ECG-FM: An open electrocardiogram foundation model"
+    authors:
+      - family-names: McKeen
+        given-names: Kaden
+    identifiers:
+      - type: other
+        value: "arXiv:2408.05178"
+    year: 2024

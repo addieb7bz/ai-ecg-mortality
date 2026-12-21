@@ -1,0 +1,40 @@
+{
+ "patients": 57153,
+ "deaths": 1741,
+ "2-year": {
+  "n": 28747,
+  "deaths": 1228,
+  "auc": {
+   "first": [
+    0.73,
+    0.716,
+    0.743
+   ],
+   "later": [
+    0.75,
+    0.737,
+    0.763
+   ],
+   "difference": [
+    0.02,
+    0.009,
+    0.031
+   ]
+  },
+  "died": {
+   "first_median": 85.0,
+   "later_median": 86.8,
+   "p": 0.0009112211629818207
+  },
+  "survived": {
+   "first_median": 61.9,
+   "later_median": 61.4,
+   "p": 0.009101295184778382
+  }
+ },
+ "hazard ratio per SD rise": [
+  1.41,
+  1.32,
+  1.5
+ ]
+}

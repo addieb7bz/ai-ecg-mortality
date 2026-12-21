@@ -1,0 +1,10 @@
+*.pt
+*.pth
+*.npy
+*.npz
+*.hdf5
+*.h5
+weights/
+runs/
+__pycache__/
+*.log
